@@ -34,5 +34,5 @@ jobs:
           context: ./src
           push: true
           tags: |
-            ghcr.io/${{ github.repository_owner }}/gym-membership:latest
-            ghcr.io/${{ github.repository_owner }}/gym-membership:${{ github.sha }}
+            ghcr.io/md-designer/gym-membership:latest
+            ghcr.io/md-designer/gym-membership:${{ github.sha }}

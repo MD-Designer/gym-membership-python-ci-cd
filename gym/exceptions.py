@@ -1,4 +1,3 @@
-
 class GymError(Exception):
     """Base exception for gym application."""
 

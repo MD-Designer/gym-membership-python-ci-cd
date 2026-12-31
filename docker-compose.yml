@@ -1,0 +1,31 @@
+
+services:
+  gym-app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    image: gym-membership:latest
+    container_name: gym-membership
+
+    stdin_open: true
+    tty: true
+
+    environment:
+      APP_ENV: production
+      GYM_DATA_DIR: /app/data
+
+    volumes:
+      - gym-data:/app/data
+
+    networks:
+      - gym-network
+
+volumes:
+  gym-data:
+    name: gym-data
+
+networks:
+  gym-network:
+    name: gym-network
+    driver: bridge

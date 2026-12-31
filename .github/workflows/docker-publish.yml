@@ -31,7 +31,8 @@ jobs:
       - name: Build and Push
         uses: docker/build-push-action@v6
         with:
-          context: ./src
+          context: .
+          file: ./Dockerfile
           push: true
           tags: |
             ghcr.io/md-designer/gym-membership:latest
